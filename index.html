@@ -437,6 +437,29 @@ html.anim .hero .rv{transition-duration:1.1s}
 .cf-ar{color:var(--acc);font-size:.8rem;line-height:1}
 .cf-go{margin-top:6px;font-size:.78rem}
 @media (prefers-reduced-motion:reduce){.fl-arrow,.fl-you .pv,.fl-ppl svg{animation:none}}
+.cs-brand{display:inline-block;background:linear-gradient(135deg,#7a1020,#a8192e);color:#f2c94c;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:20px;margin-bottom:10px;border:1px solid rgba(242,201,76,.4)}
+.cs-how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 4px}
+.cs-how div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center}
+.cs-how b{display:block;font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--acc)}
+.cs-how span{font-size:.72rem;color:var(--muted);line-height:1.35}
+.cs-flow{background:radial-gradient(ellipse at top,rgba(242,201,76,.08),transparent 60%),var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px 12px;display:flex;flex-direction:column;align-items:center}
+.cs-row{width:100%;max-width:620px;display:grid;grid-template-columns:74px 1fr auto;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.cs-row.me{border-color:var(--acc);background:linear-gradient(135deg,rgba(242,201,76,.14),var(--card))}
+.cs-row .lv{font-size:.8rem;font-weight:700;line-height:1.2}.cs-row .lv small{display:block;font-weight:500;color:var(--muted);font-size:.68rem}
+.cs-row .ic{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.cs-row .ic svg{width:18px;height:18px;animation:flPop .45s cubic-bezier(.2,.9,.3,1.4) backwards}
+.cs-row .ic i{font-style:normal;font-size:.72rem;color:var(--acc);font-weight:700;margin-left:3px}
+.cs-row .v{text-align:right;font-size:.74rem;color:var(--muted);white-space:nowrap}.cs-row .v b{display:block;color:var(--acc);font-size:.95rem}
+.cs-ar{width:2px;height:14px;background:repeating-linear-gradient(to bottom,var(--acc) 0 4px,transparent 4px 7px);background-size:2px 14px;animation:flDash .9s linear infinite;opacity:.8}
+.cs-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.cs-sum div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.cs-sum span{display:block;font-size:.72rem;color:var(--muted)}
+.cs-sum b{font-family:'Playfair Display',serif;font-size:1.3rem}
+.cs-sum .hl{background:var(--acc);border-color:var(--acc)}.cs-sum .hl span,.cs-sum .hl b{color:var(--navy)}
+.cs-pts{margin-top:14px;background:rgba(242,201,76,.06);border:1px dashed rgba(242,201,76,.45);border-radius:14px;padding:14px 16px}
+.cs-pts b{font-size:.92rem}.cs-pts p{margin:4px 0 0;font-size:.86rem;color:var(--muted)}.cs-pts p strong{color:var(--acc)}
+.cs-tab td:nth-child(2),.cs-tab th:nth-child(2){text-align:center}
+@media(max-width:600px){.cs-how,.cs-sum{grid-template-columns:1fr}.cs-how div,.cs-sum div{display:flex;justify-content:space-between;align-items:center;text-align:left;gap:10px}.cs-how span{text-align:right}.cs-row{grid-template-columns:62px 1fr auto;padding:8px 10px;gap:8px}.cs-row .ic svg{width:15px;height:15px}.tabs{grid-template-columns:1fr!important}}
 @media(max-width:900px){.story{grid-template-columns:1fr;gap:34px}}
 @media(max-width:900px){.stats-bar{grid-template-columns:1fr 1fr;margin-top:44px}.stats-bar div:nth-child(2){border-right:none}.stats-bar div{border-bottom:1px solid var(--line);text-align:center}.gal2,.lines{grid-template-columns:1fr}.cat-search{flex-direction:column}.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}.tabs button{padding:12px 8px;font-size:.85rem}.cat-card ul{columns:1}}
 @media(max-width:900px){.svc-grid{grid-template-columns:1fr}.hero::before{width:340px;height:340px;right:-140px}}
@@ -543,6 +566,7 @@ html.anim .hero .rv{transition-duration:1.1s}
     <p class="lead">Escolha como você quer trabalhar e mexa nos valores para ver o resultado.</p>
     <div class="tabs">
       <button class="on" data-tab="rede">Construindo seu time de vendas (rede)</button>
+      <button data-tab="consorcio">Consórcio · ATL Finance</button>
       <button data-tab="revenda">Revendendo perfumes</button>
     </div>
 
@@ -585,6 +609,48 @@ html.anim .hero .rv{transition-duration:1.1s}
 
       <a class="btn btn-wa" data-wa="Olá, Luiz Ronny! Fiz a simulação de rede no seu site e quero ser consultor(a) da Atlântica Natural." href="#"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg> Quero construir meu time de vendas (rede)</a>
       <p class="note">Simulação ilustrativa. O bônus é calculado sobre a pontuação de bônus de cada compra e só é pago a quem está ativo no mês. Aqui usamos o valor da compra em reais para facilitar o entendimento. Confirme os detalhes com o Luiz Ronny.</p>
+    </div>
+
+    <!-- CONSORCIO ATL FINANCE -->
+    <div class="panel" id="p-consorcio" hidden>
+      <span class="cs-brand">ATL Finance</span>
+      <h3>Ganhos com consórcio</h3>
+      <p class="hint">Cada carta de crédito (consórcio de carro, moto ou imóvel) fechada gera ganhos para você e para o seu time. No total, uma carta paga <b>até 2%</b> do valor do crédito, dividido em <b>7 meses</b>.</p>
+      <div class="cs-how">
+        <div><b>1%</b><span>no 1º nível: o consórcio que você fecha</span></div>
+        <div><b>0,14%</b><span>em cada nível do time, do 2º ao 8º</span></div>
+        <div><b>7 meses</b><span>o ganho é pago em parcelas mensais</span></div>
+      </div>
+
+      <span class="lbl">1. Valor da carta de crédito</span>
+      <div class="money"><span>R$</span><input type="number" id="csVal" value="120000" min="0" step="1000" inputmode="decimal"></div>
+      <div class="chips" style="margin-top:12px" id="csValQ"></div>
+
+      <span class="lbl">2. Quantos consórcios você fecha</span>
+      <div class="chips" id="csMe"></div>
+
+      <span class="lbl">3. Quantos consórcios o seu time fecha em cada nível (2º ao 8º)</span>
+      <div class="chips" id="csTeam"></div>
+
+      <span class="lbl">4. Veja em desenho</span>
+      <div class="cs-flow" id="csFlow"></div>
+
+      <span class="lbl">5. A conta, nível por nível</span>
+      <div class="tbl"><table class="receipt cs-tab" id="csTab"></table></div>
+
+      <div class="cs-sum">
+        <div><span>Total a receber</span><b id="csTot">—</b></div>
+        <div class="hl"><span>Por mês, durante 7 meses</span><b id="csMes">—</b></div>
+        <div><span>Só do seu fechamento</span><b id="csMeTot">—</b></div>
+      </div>
+
+      <div class="cs-pts">
+        <b>🏅 Pontos de qualificação</b>
+        <p id="csPts"></p>
+      </div>
+
+      <a class="btn btn-wa" data-wa="Olá, Luiz Ronny! Fiz a simulação de consórcio (ATL Finance) no seu site e quero saber como começar." href="#"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg> Quero trabalhar com consórcio</a>
+      <p class="note">Simulação ilustrativa, com base no plano de ganhos da ATL Finance (1% no 1º nível e 0,14% do 2º ao 8º nível, pagos em 7 meses). Os ganhos dependem de qualificação e das regras vigentes. Confirme os detalhes com o Luiz Ronny.</p>
     </div>
 
     <!-- REVENDA -->
@@ -902,8 +968,7 @@ function $(id){return document.getElementById(id)}
 document.querySelectorAll('.tabs button').forEach(function(b){
   b.addEventListener('click',function(){
     document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
-    $('p-rede').hidden = b.dataset.tab!=='rede';
-    $('p-revenda').hidden = b.dataset.tab!=='revenda';
+    ['rede','consorcio','revenda'].forEach(function(k){$('p-'+k).hidden = b.dataset.tab!==k});
   });
 });
 
@@ -1059,6 +1124,7 @@ function waLink(txt){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponen
 var WA_CTA=function(t){return '<br><a href="'+waLink(t||'Olá, Luiz Ronny! Vim pelo site e tenho uma dúvida.')+'" target="_blank" rel="noopener">👉 Falar com o Luiz Ronny no WhatsApp</a>'};
 
 var KB=[
+ {k:['consorcio','consórcio','atl finance','finance','carta de credito','carta de crédito','carro','imovel','imóvel'],r:'Com a <b>ATL Finance</b> você ganha com consórcio de carro, moto ou imóvel. Cada carta fechada paga <b>até 2%</b> do valor do crédito, em 7 meses:<br>• <b>1%</b> no 1º nível, o consórcio que você fecha<br>• <b>0,14%</b> em cada nível do time, do 2º ao 8º<br>Exemplo: carta de R$ 120.000 = <b>R$ 1.200</b> para você (R$ 171,42 por mês) e R$ 168 por nível do time.<br><a href="?sim=consorcio#simulador" onclick="closeBot();var b=document.querySelector(\'.tabs button[data-tab=consorcio]\');if(b)b.click()">👉 Ver o simulador de consórcio</a>'},
  {k:['oi','ola','olá','bom dia','boa tarde','boa noite','tudo bem','e ai'],r:'Olá! 😊 Que bom te ver por aqui. Posso te explicar o que é a Atlântica Natural, como se cadastrar, os produtos e quanto dá para ganhar. O que você quer saber?'},
  {k:['o que e','oque e','atlantica','empresa','quem sao','sobre a'],r:'A Atlântica Natural é uma empresa de vendas diretas que une <b>mais de 600 produtos</b> (ozonizados, perfumaria e cosméticos) com <b>serviços</b> como ATL Med, ATL TV, ATL Next e ATL Energy. Como consultor(a), você ganha vendendo e também montando sua equipe.'},
  {k:['cadastr','como entro','como entrar','participar','comecar','começar','inscrever','me tornar','ser consultor','quero entrar'],r:'Para se cadastrar é simples: você fala com o Luiz Ronny, ele te passa o link de cadastro e te acompanha nos primeiros passos, do primeiro pedido até as primeiras vendas.'+WA_CTA('Olá, Luiz Ronny! Quero me cadastrar na Atlântica Natural.')},
@@ -1200,6 +1266,35 @@ var CATALOGO_DADOS=[
   lb.addEventListener('click',function(){lb.classList.remove('on')});
 })();
 
+
+/* ===== CONSÓRCIO · ATL FINANCE ===== */
+(function(){
+  var VALS=[50000,80000,120000,200000,300000], MES=[1,2,3,5], TIME=[0,1,2,5,10], me=1, tm=1;
+  var CS_PCT=[1,0.14,0.14,0.14,0.14,0.14,0.14,0.14];
+  function m7(v){return Math.floor(v*100/7)/100}
+  function bc(c,n,max,d){var h='';for(var i=0;i<Math.min(n,max);i++)h+=boneco(c).replace('<svg','<svg style="animation-delay:'+(d+i*40)+'ms"');if(n>max)h+='<i>+'+(n-max)+'</i>';if(!n)h='<i style="color:var(--muted)">nenhum</i>';return h}
+  chipGroup($('csValQ'),VALS.map(function(v){return 'R$ '+(v/1000)+' mil'}),2,function(k){$('csVal').value=VALS[k];cs()});
+  chipGroup($('csMe'),MES.map(function(v){return v+(v===1?' consórcio':' consórcios')}),0,function(k){me=MES[k];cs()});
+  chipGroup($('csTeam'),TIME.map(function(v){return v===0?'Nenhum':v+' por nível'}),1,function(k){tm=TIME[k];cs()});
+  $('csVal').addEventListener('input',function(){$('csValQ').querySelectorAll('.chip').forEach(function(x,i){x.classList.toggle('on',VALS[i]==$('csVal').value)});cs()});
+  function cs(){
+    var v=+$('csVal').value||0, rows='<tr><th>Nível</th><th>%</th><th>Total</th><th>Por mês</th></tr>', flow='', tot=0, totMes=0, meTot=0;
+    for(var n=0;n<8;n++){
+      var q=n===0?me:tm, pct=CS_PCT[n], g=v*pct/100*q, gm=m7(v*pct/100)*q;
+      tot+=g; totMes+=gm; if(n===0)meTot=g;
+      rows+='<tr class="'+(q?'':'lock')+'"><td><b>'+(n+1)+'º</b> '+(n===0?'<span class="calc">você fecha '+q+'</span>':'<span class="calc">time fecha '+q+'</span>')+'</td><td>'+String(pct).replace('.',',')+'%</td><td>'+brl(g)+'</td><td>'+brl(gm)+'</td></tr>';
+      if(n>0)flow+='<div class="cs-ar"></div>';
+      flow+='<div class="cs-row'+(n===0?' me':'')+'"><div class="lv">'+(n+1)+'º nível<small>'+(n===0?'você':'seu time')+'</small></div><div class="ic">'+bc(n===0?'#f2c94c':LVC[(n-1)%3],q,10,n*60)+'</div><div class="v">'+String(pct).replace('.',',')+'%<b>'+brl(g)+'</b></div></div>';
+    }
+    rows+='<tr><td><b>Total</b></td><td>até 2%</td><td><b>'+brl(tot)+'</b></td><td><b>'+brl(totMes)+'</b></td></tr>';
+    $('csTab').innerHTML=rows; $('csFlow').innerHTML=flow;
+    $('csTot').textContent=brl(tot); $('csMes').textContent=brl(totMes); $('csMeTot').textContent=brl(meTot);
+    var pts=Math.round(v*0.02), pm=Math.floor(pts/7);
+    $('csPts').innerHTML='Cada carta de <strong>'+br0(v)+'</strong> gera <strong>'+pts.toLocaleString('pt-BR')+' pontos</strong> (2% do valor), divididos em 7 meses: <strong>'+pm.toLocaleString('pt-BR')+' pontos por mês</strong>. Os pontos contam para a sua qualificação no plano.';
+  }
+  cs();
+})();
+
 /* ===== ANIMAÇÕES AO ROLAR ===== */
 (function(){
   var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
@@ -1218,7 +1313,7 @@ var CATALOGO_DADOS=[
   // segurança: nada fica invisível
   setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')})},1500);
 })();
-/* ===== Atalhos: ?sim=rede|revenda  ?svc=med|chip|tv ===== */
+/* ===== Atalhos: ?sim=rede|consorcio|revenda  ?svc=med|chip|tv ===== */
 (function(){
   var q=new URLSearchParams(location.search), sim=q.get('sim'), svc=q.get('svc'), alvo=null;
   if(sim){var bt=document.querySelector('.tabs button[data-tab="'+sim+'"]'); if(bt){bt.click(); alvo=$('simulador');}}
